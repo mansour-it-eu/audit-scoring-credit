@@ -10,7 +10,7 @@ German Credit (OpenML) : 1000 demandeurs, 20 variables. Jeu public, ancien et li
 
 ## Avancement
 - [x] Modèle de base (régression logistique)
-- [ ] Qualification juridique
+- [x] Qualification juridique
 - [ ] Audit d'équité
 - [ ] Explicabilité et robustesse
 - [ ] Recommandations
